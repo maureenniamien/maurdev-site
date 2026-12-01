@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://maurdev.com/sitemap.xml
